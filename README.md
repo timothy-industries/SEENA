@@ -2,6 +2,8 @@
 
 # SEENA
 
+The live door this book grades: [SEO Audit: Why Your Site Is Not Ranking](https://timothy.stitchverse.net/rank) — TIMOTHY's Rank door, graded against this book.
+
 **The SEO lawbook for small estates that have to earn being found.**
 110 laws, a 17-item prohibited register, seven playbooks, and twelve
 blocking pre-ship gates — the search engine optimization checklist,
