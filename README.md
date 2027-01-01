@@ -77,14 +77,13 @@ ranking is never promised. That restraint is the product.
 
 The skill is **Apache-2.0** ([LICENSE](LICENSE)). The lawbook text,
 checks, and mapping are **CC BY 4.0** ([LICENSE-LAWBOOK](LICENSE-LAWBOOK))
-— attribution carries the DANCA Media name into every fork. See
+— attribution carries the TIMOTHY name into every fork. See
 [NOTICE](NOTICE).
 
 ## Author
 
-SEENA is written and maintained by **DANCA Media**
-([danca.world](https://danca.world)), from the operating record of a
-live multi-site estate: every law in this book began as a founder
+SEENA is written and maintained by **TIMOTHY**, from the operating
+record of a live multi-site estate: every law in this book began as a founder
 ruling, a real defect, a benchmark finding, or a field practice that
 survived grading against the estate's own pages. The amendment record
 is the changelog — each new law arrives the way the existing ones did,

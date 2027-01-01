@@ -4,7 +4,7 @@ description: "SEENA — the SEO lawbook: a 110-law search, inbound, content, and
 license: Apache-2.0 (skill); CC BY 4.0 (lawbook text — see LICENSE-LAWBOOK)
 compatibility: Works with any agent that reads the agentskills.io SKILL.md format (Claude Code, Codex, Cursor, Copilot, Gemini). No tooling is required; the checks run against served pages with a browser and a search console.
 metadata:
-  author: DANCA Media
+  author: TIMOTHY
   version: "1.0.0"
 ---
 
