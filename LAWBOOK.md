@@ -2,6 +2,8 @@
 
 ## The golden rulebook of search, inbound, content, and social for a small multi-estate operator
 
+> Why these books exist in this form: the knowledge behind TIMOTHY could not stay in one person's head. The founder's framework, the Systems Theory of Sustainable Human Capacity, names the reason. Human capacity is variable, and the systems built around people usually assume the opposite, an error he calls the Flatline Fallacy. After a traumatic brain injury and a seizure, that variability was his daily operating condition, so what he knows had to be written as law, checked by gates, and kept where it survives the day and survives him. That is what these books are. They protect human work because the first human they had to protect was the one building them.
+
 **Ratified 2026-12-08. Golden Edition, amended through 2026-12-28.**
 
 110 laws in seven books — **D** Discovery, **P** The Page, **PR** Proof,
