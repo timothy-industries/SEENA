@@ -12,8 +12,8 @@ of a working multi-site operator, written as law with the failure each
 law prevents.
 
 ```bash
-# Install the skill (Claude Code; other agents: copy SKILL.md + the book into your skills folder)
-git clone https://github.com/timothy-industries/SEENA.git ~/.claude/skills/seena
+# Clone the book
+git clone https://github.com/timothy-industries/SEENA.git
 ```
 
 ## The problem
@@ -57,10 +57,6 @@ SEENA is that lawbook, enforced:
   documentation, the spam policies, IndexNow, Search Console, Core
   Web Vitals), so you can find the law by the framework you already
   answer to.
-- **[SKILL.md](SKILL.md)** — the method as an agent skill
-  (agentskills.io format): cite by number, verify at the source, run
-  the gates, convictions become checks.
-
 Start with the laws most estates are already breaking: **D2** (one
 intent, one owning page), **P4** (schema equals visible, exactly),
 **D8/F10** (llms.txt is hygiene, not a strategy), **PR1** (proof from
@@ -77,7 +73,7 @@ ranking is never promised. That restraint is the product.
 
 ## License
 
-The skill is **Apache-2.0** ([LICENSE](LICENSE)). The lawbook text,
+All other material in this repository is **Apache-2.0** ([LICENSE](LICENSE)). The lawbook text,
 checks, and mapping are **CC BY 4.0** ([LICENSE-LAWBOOK](LICENSE-LAWBOOK))
 — attribution carries the TIMOTHY name into every fork. See
 [NOTICE](NOTICE).
