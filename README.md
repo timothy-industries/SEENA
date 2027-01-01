@@ -13,7 +13,7 @@ law prevents.
 
 ```bash
 # Install the skill (Claude Code; other agents: copy SKILL.md + the book into your skills folder)
-git clone https://github.com/blackadidanca/seena.git ~/.claude/skills/seena
+git clone https://github.com/timothy-industries/SEENA.git ~/.claude/skills/seena
 ```
 
 ## The problem
